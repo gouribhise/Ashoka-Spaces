@@ -1,0 +1,153 @@
+```css
+/* TESTIMONIAL SECTION */
+
+.testimonials-section {
+  padding: 55px 0;
+  background: #f8fafc;
+}
+
+/* SECTION HEADER */
+
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.testimonials-line {
+  display: block;
+  width: 45px;
+  height: 3px;
+  background: #f59e0b;
+  margin: 0 auto 12px;
+}
+
+.testimonials-header h2 {
+  color: #102653;
+  font-size: 29px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.testimonials-header p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* TESTIMONIAL CARD */
+
+.testimonial-card {
+  position: relative;
+  height: 100%;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+  transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.1);
+}
+
+/* QUOTE ICON */
+
+.testimonial-quote {
+  color: #f59e0b;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+/* REVIEW */
+
+.testimonial-review {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.8;
+  min-height: 100px;
+  margin-bottom: 15px;
+}
+
+/* STAR RATING */
+
+.testimonial-stars {
+  display: flex;
+  gap: 5px;
+  color: #f59e0b;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* CLIENT DETAILS */
+
+.testimonial-client {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-top: 15px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.testimonial-client img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #f59e0b;
+}
+
+.testimonial-client h5 {
+  color: #102653;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.testimonial-client span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+  .testimonials-section {
+    padding: 45px 0;
+  }
+
+  .testimonial-review {
+    min-height: auto;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+  .testimonials-section {
+    padding: 35px 0;
+  }
+
+  .testimonials-header h2 {
+    font-size: 23px;
+  }
+
+  .testimonials-header p {
+    font-size: 12px;
+    padding: 0 10px;
+  }
+
+  .testimonial-card {
+    padding: 20px;
+  }
+
+  .testimonial-review {
+    font-size: 13px;
+  }
+
+}
+```

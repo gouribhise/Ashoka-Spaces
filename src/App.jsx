@@ -6,6 +6,7 @@ import { BrowserRouter,Routes,Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import './App.css'
 import Home from './pages/Home'
+import Footer from './components/Footer'
 function App(){
 
 return (
@@ -22,6 +23,7 @@ return (
         <Route path="/property/:id" element={<Single/>}/>
         <Route path="/contact" element={<Contact />} /> */}
       </Routes>
+      <Footer/>
  </BrowserRouter>
    
  </>
