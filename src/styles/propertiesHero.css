@@ -1,0 +1,81 @@
+/* Properties Hero Section */
+
+.properties-hero {
+  width: 100%;
+  min-height: 180px;
+  background-image: url("../assets/home/city_skyline.jpg");
+  background-size: cover;
+  background-position: center 45%;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Dark Overlay */
+
+.properties-hero-overlay {
+  width: 100%;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(
+    90deg,
+    rgba(10, 20, 35, 0.85) 0%,
+    rgba(10, 20, 35, 0.55) 45%,
+    rgba(10, 20, 35, 0.08) 100%
+  );
+}
+
+/* Hero Content */
+
+.properties-hero-content {
+  color: #ffffff;
+  padding: 25px 0;
+}
+
+.properties-hero-content h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.properties-hero-content p {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  margin: 0;
+  color: #f8fafc;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .properties-hero,
+  .properties-hero-overlay {
+    min-height: 155px;
+  }
+
+  .properties-hero-content h1 {
+    font-size: 28px;
+  }
+
+  .properties-hero-content p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .properties-hero,
+  .properties-hero-overlay {
+    min-height: 135px;
+  }
+
+  .properties-hero-content h1 {
+    font-size: 24px;
+  }
+
+  .properties-hero-content p {
+    font-size: 12px;
+  }
+}
