@@ -8,6 +8,8 @@ import "./App.css";
 import Home from "./pages/Home";
 import Footer from "./components/Footer";
 import Properties from "./pages/Properties";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
 function App() {
   return (
     <>
@@ -17,12 +19,14 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/properties" element={<Properties />} />
-          {/* <Route path="/about" element={<About />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+          {/* 
         <Route path="/agents" element={<AgentsPage />} />
         <Route path="/services" element={<Services />} />
       
         <Route path="/property/:id" element={<Single/>}/>
-        <Route path="/contact" element={<Contact />} /> */}
+      */}
         </Routes>
         <Footer />
       </BrowserRouter>
